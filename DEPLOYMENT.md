@@ -2,7 +2,7 @@
 
 ## Deployment status
 
-Deployment configuration is prepared for Vercel (frontend), Render (FastAPI) and Neon (PostgreSQL). No provider account has been authorized and no public deployment or cloud database has been created yet. A public URL is therefore not available.
+Deployment configuration is prepared for Vercel (frontend), Render (FastAPI) and Neon (PostgreSQL). A free Neon PostgreSQL project named `bizgrowth-ai` has been created in the Oregon region. No database credentials have been copied into application settings, and no GitHub repository, Render service or Vercel project has been created yet. A public application URL is therefore not available.
 
 The configuration targets free plans for an evaluation/demo deployment. Free-tier limits and provider terms can change; do not enable paid services or add-ons without approval. Render free services can sleep when idle, so the first request can be delayed. This setup is not a production SLA for real business operations.
 

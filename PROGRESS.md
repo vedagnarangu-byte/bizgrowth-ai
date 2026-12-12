@@ -38,7 +38,7 @@
 - The browser's preexisting shared-demo token received the expected 401 and was cleared; the public landing and private-demo startup then worked.
 - Docker Compose could not be validated or run because the Docker executable is unavailable.
 - The initial Alembic migration applied successfully to a fresh scratch SQLite database; `alembic check` reported no schema drift. This does not substitute for validation against Neon/PostgreSQL.
-- Deployment configuration is prepared but not yet deployed: actual GitHub, Neon, Render and Vercel authorization and provider-side environment configuration remain required.
+- Deployment configuration is prepared but not yet deployed. The user has signed into GitHub, Render, Vercel and Neon; a free Neon PostgreSQL project was created in Oregon. GitHub repository creation/push and Render/Vercel project setup remain pending.
 - `frontend/vercel.json` and `render.yaml` parsed successfully. Local database and environment files are excluded by `.gitignore` and `.dockerignore`.
 
 ## Remaining verification before a public production launch
