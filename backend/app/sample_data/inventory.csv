@@ -1,0 +1,5 @@
+product_id,product_name,stock_quantity,reorder_level,unit_cost,snapshot_date
+P-101,Wireless Earbuds,8,10,1200,2025-12-31
+P-102,Smart Watch,14,8,2200,2025-12-31
+P-103,USB-C Charger,110,20,550,2025-12-31
+P-104,Phone Stand,22,12,380,2025-12-31

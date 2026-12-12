@@ -1,0 +1,25 @@
+expense_id,date,category,description,amount
+E-1001,2025-10-20,Inventory,October inventory purchases,95000
+E-1002,2025-10-20,Marketing,October digital advertising,22000
+E-1003,2025-10-20,Operations,October logistics and operations,28000
+E-1004,2025-10-20,Salaries,October payroll,45000
+E-1005,2025-11-20,Inventory,November inventory purchases,98000
+E-1006,2025-11-20,Marketing,November digital advertising,25000
+E-1007,2025-11-20,Operations,November logistics and operations,30000
+E-1008,2025-11-20,Salaries,November payroll,45000
+E-1009,2025-12-20,Inventory,December inventory purchases,118000
+E-1010,2025-12-20,Marketing,December digital advertising,32000
+E-1011,2025-12-20,Operations,December logistics and operations,35000
+E-1012,2025-12-20,Salaries,December payroll,47000
+E-9001,2025-07-20,Inventory,July inventory purchases,82000
+E-9002,2025-07-20,Marketing,July digital advertising,18000
+E-9003,2025-07-20,Operations,July logistics and operations,24000
+E-9004,2025-07-20,Salaries,July payroll,42000
+E-9005,2025-08-20,Inventory,August inventory purchases,85000
+E-9006,2025-08-20,Marketing,August digital advertising,19000
+E-9007,2025-08-20,Operations,August logistics and operations,25000
+E-9008,2025-08-20,Salaries,August payroll,42000
+E-9009,2025-09-20,Inventory,September inventory purchases,87000
+E-9010,2025-09-20,Marketing,September digital advertising,20000
+E-9011,2025-09-20,Operations,September logistics and operations,26000
+E-9012,2025-09-20,Salaries,September payroll,43000

@@ -1,0 +1,104 @@
+:root,
+:root[data-theme="light"] {
+  color-scheme: light;
+  --background: #F5F4ED;
+  --surface: #FFFDF8;
+  --surface-muted: #EFEEE7;
+  --text-primary: #262624;
+  --text-secondary: #77756E;
+  --text-secondary-readable: #6F6D66;
+  --text-muted: #6F6D66;
+  --border: #E5E1D8;
+  --border-strong: #D7D2C7;
+  --accent: #C15F3C;
+  --accent-strong: #A84F31;
+  --accent-text: #A84F31;
+  --accent-hover: #934629;
+  --on-accent: #FFFDF8;
+  --accent-soft: #F5E9E2;
+  --positive: #397A59;
+  --positive-soft: #E7F0E8;
+  --secondary-accent: #527E9C;
+  --secondary-soft: #E7EEF1;
+  --warning: #94703B;
+  --warning-soft: #F3EDDF;
+  --danger: #A95848;
+  --danger-soft: #F3E7E1;
+  --chart-primary: #C15F3C;
+  --chart-secondary: #527E9C;
+  --chart-amber: #AD8650;
+  --shadow-color: rgba(38, 38, 36, .06);
+  --shadow-card: 0 2px 9px var(--shadow-color);
+  --shadow-float: 0 16px 46px rgba(38, 38, 36, .16);
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --background: #262624;
+  --surface: #30302E;
+  --surface-muted: #383835;
+  --text-primary: #F0EEE6;
+  --text-secondary: #B0AEA5;
+  --text-secondary-readable: #B0AEA5;
+  --text-muted: #A4A29A;
+  --border: #42423E;
+  --border-strong: #55544F;
+  --accent: #D97757;
+  --accent-strong: #E38665;
+  --accent-text: #E38665;
+  --accent-hover: #EC9674;
+  --on-accent: #262624;
+  --accent-soft: #48362F;
+  --positive: #87B89A;
+  --positive-soft: #34443A;
+  --secondary-accent: #91AEC4;
+  --secondary-soft: #34414A;
+  --warning: #D0AD70;
+  --warning-soft: #484132;
+  --danger: #D59880;
+  --danger-soft: #493832;
+  --chart-primary: #D97757;
+  --chart-secondary: #91AEC4;
+  --chart-amber: #D0AD70;
+  --shadow-color: rgba(0, 0, 0, .18);
+  --shadow-card: 0 2px 10px var(--shadow-color);
+  --shadow-float: 0 18px 50px rgba(0, 0, 0, .42);
+}
+
+html,
+body,
+button,
+input,
+select,
+textarea,
+.sidebar,
+.topbar,
+.panel,
+.kpi-card,
+.command-palette,
+.profile-menu,
+.alert-popover,
+.chat-panel,
+.toast {
+  transition:
+    background-color .22s ease,
+    color .18s ease,
+    border-color .2s ease,
+    box-shadow .2s ease;
+}
+
+.route-transition{will-change:opacity,transform}
+.nav-active-indicator{will-change:transform}
+.kpi-card,.panel,.recommendation-card,.report-card{backface-visibility:hidden}
+.recommendation-card,.kanban-card,.primary,.secondary,.icon-button,.sidebar nav a{transition:transform .18s ease,background-color .18s ease,color .18s ease,border-color .18s ease,box-shadow .18s ease}
+.recommendation-card:hover,.kanban-card:hover{box-shadow:var(--shadow-float)}
+.auth-visual{isolation:isolate}
+.auth-orb{z-index:0;animation:quiet-drift 12s ease-in-out infinite alternate}
+.orb-two{animation-delay:-4s}
+.skeleton{background:linear-gradient(90deg,var(--surface-muted),var(--border),var(--surface-muted));background-size:200% 100%;animation:skeleton-shimmer 1.4s ease-in-out infinite}
+@keyframes quiet-drift{from{transform:translate3d(0,0,0)}to{transform:translate3d(-12px,-9px,0)}}
+@keyframes skeleton-shimmer{from{background-position:100% 0}to{background-position:-100% 0}}
+@media(max-width:1180px){.skeleton-kpis{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:900px){.skeleton-charts{grid-template-columns:1fr}}
+@media(max-width:620px){.skeleton-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.skeleton-heading{width:100%;min-width:0}}
+@media(prefers-reduced-motion:reduce){.route-transition,.nav-active-indicator,.auth-orb,.skeleton{animation:none!important;transition:none!important}}
