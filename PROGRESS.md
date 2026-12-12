@@ -25,7 +25,7 @@
 - Gemini is optional. No live Gemini key was available for verification; deterministic fallback behavior was tested.
 - Demo data cleanup runs when a new demo session starts, not on a scheduled background job. Public demo-start traffic has no distributed/IP rate limit.
 - SQLite is the local default; production startup requires PostgreSQL and applies the versioned Alembic migration before serving.
-- Docker, live deployment, Lighthouse/axe and production HTTPS were not verified in this environment. No GitHub/provider account is authenticated in this session, so no remote resources have been created.
+- Docker, live deployment, Lighthouse/axe and production HTTPS were not verified. The public GitHub repository and free Neon project exist; Render and Vercel remain unconfigured because their GitHub integrations point to a different account.
 - An evaluation brief requests a Digital Amethyst palette, but an earlier explicit product-design instruction selected warm ivory/charcoal/terracotta. The existing warm palette is retained pending clarification.
 
 ## Verification
@@ -38,7 +38,7 @@
 - The browser's preexisting shared-demo token received the expected 401 and was cleared; the public landing and private-demo startup then worked.
 - Docker Compose could not be validated or run because the Docker executable is unavailable.
 - The initial Alembic migration applied successfully to a fresh scratch SQLite database; `alembic check` reported no schema drift. This does not substitute for validation against Neon/PostgreSQL.
-- Deployment configuration is prepared but not yet deployed. A free Neon PostgreSQL project was created in Oregon, and the public GitHub repository was created. The first Git push was rejected because the local credential helper selected a previously stored account; the correct GitHub account is now available locally, and source push plus Render/Vercel project setup remain pending.
+- Deployment configuration is prepared but not yet deployed. The public GitHub repository contains the pushed source, and the free Neon PostgreSQL project is in Oregon. Render and Vercel still need repository access configured for the new GitHub account before the backend/frontend services can be created.
 - `frontend/vercel.json` and `render.yaml` parsed successfully. Local database and environment files are excluded by `.gitignore` and `.dockerignore`.
 
 ## Remaining verification before a public production launch
@@ -46,4 +46,4 @@
 - Provide a deployment URL and verify HTTPS, production CORS, cold start, persistent database behavior, backup/restore and real-device accessibility/performance.
 - Run Docker Compose build/config checks in an environment with Docker.
 - Test Gemini with a controlled non-production key and verify provider-side data-handling settings.
-- Add scheduled demo cleanup, distributed demo endpoint rate limiting, observability and a database migration tool before scaling production use.
+- Add scheduled demo cleanup, distributed demo endpoint rate limiting and observability before scaling production use.

@@ -2,7 +2,7 @@
 
 ## Deployment status
 
-Deployment configuration is prepared for Vercel (frontend), Render (FastAPI) and Neon (PostgreSQL). A free Neon PostgreSQL project named `bizgrowth-ai` has been created in the Oregon region. The public GitHub repository is [vedagnarangu-byte/bizgrowth-ai](https://github.com/vedagnarangu-byte/bizgrowth-ai). The first push was rejected because Git Credential Manager selected a different saved account; the correct account is now available locally and the push is pending. No database credentials have been copied into application settings, and no Render service or Vercel project has been created yet. A public application URL is therefore not available.
+Deployment configuration is prepared for Vercel (frontend), Render (FastAPI) and Neon (PostgreSQL). A free Neon PostgreSQL project named `bizgrowth-ai` has been created in the Oregon region, and source is pushed to the public repository [vedagnarangu-byte/bizgrowth-ai](https://github.com/vedagnarangu-byte/bizgrowth-ai). Render and Vercel are currently connected to a different GitHub account, so the new repository is not yet available to their import flows. No database credentials have been copied into application settings; the Render service and Vercel project are not yet created. A public application URL is therefore not available.
 
 The configuration targets free plans for an evaluation/demo deployment. Free-tier limits and provider terms can change; do not enable paid services or add-ons without approval. Render free services can sleep when idle, so the first request can be delayed. This setup is not a production SLA for real business operations.
 
