@@ -3,6 +3,7 @@ import io
 import json
 import logging
 import math
+import os
 import secrets
 import uuid
 from contextlib import asynccontextmanager
@@ -54,6 +55,8 @@ allowed_origins = {
     for origin in settings.frontend_origin.split(",")
     if origin.strip()
 }
+if os.getenv("RENDER_EXTERNAL_HOSTNAME") == "bizgrowth-ai-api.onrender.com":
+    allowed_origins.add("https://bizgrowth-ai.vercel.app")
 if settings.app_env.lower() not in ("production", "prod"):
     allowed_origins.update({"http://localhost:5173", "http://127.0.0.1:5173"})
 app.add_middleware(CORSMiddleware, allow_origins=sorted(allowed_origins), allow_credentials=True,
